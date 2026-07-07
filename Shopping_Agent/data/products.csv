@@ -1,0 +1,13 @@
+id,name,category,price,rating,reviews_count,discount_pct,offer_text,stock,description
+1,Sony WH-1000XM5,Audio,329.99,4.8,12450,18,"Bank offer 10% cashback",25,"Premium noise-cancelling wireless headphones"
+2,Apple AirPods Pro 2,Audio,249.00,4.7,18900,12,"Free 3-month music subscription",40,"In-ear ANC earbuds with spatial audio"
+3,Samsung Galaxy Buds2 Pro,Audio,179.99,4.5,8600,22,"Bundle offer with Samsung devices",35,"Hi-fi wireless earbuds with ANC"
+4,Dell XPS 13,Computers,1099.00,4.6,4100,15,"No-cost EMI for 6 months",12,"13-inch ultrabook for productivity"
+5,MacBook Air M3,Computers,1299.00,4.9,7200,8,"Student discount available",18,"Lightweight laptop with Apple M3 chip"
+6,Lenovo ThinkPad E14,Computers,799.00,4.4,3900,20,"Corporate discount up to 5%",21,"Business laptop with strong keyboard"
+7,ASUS ROG Strix G16,Computers,1499.00,4.6,2800,10,"Gaming bundle with mouse",9,"Gaming laptop with high refresh display"
+8,Kindle Paperwhite,Electronics,159.99,4.7,22300,25,"Prime Day lightning deal",60,"Glare-free e-reader with warm light"
+9,Samsung 55-inch QLED TV,Electronics,749.00,4.5,5100,30,"Festival offer + installation",14,"4K smart TV with vivid QLED panel"
+10,LG 27-inch 4K Monitor,Electronics,319.00,4.6,4700,17,"Extra 2-year warranty",27,"IPS monitor for creators and professionals"
+11,Logitech MX Master 3S,Accessories,99.99,4.8,13200,14,"Combo discount with keyboard",55,"Ergonomic productivity mouse"
+12,Anker 20000mAh Power Bank,Accessories,59.99,4.4,16750,28,"Limited-time coupon",70,"Fast-charging power bank for travel"
